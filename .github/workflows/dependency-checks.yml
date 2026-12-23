@@ -18,9 +18,6 @@ on:
       - scripts/dependency_updates.py
       - .github/dependabot.yml
       - .github/workflows/dependency-checks.yml
-  schedule:
-    - cron: '17 22 * * *' # Daily engine check, 06:17 Taipei time
-    - cron: '47 22 * * 6' # Next Python, Sunday 06:47 Taipei time
   workflow_dispatch:
 
 # Dependabot creates the PRs. Neither the scheduled probe nor code from a PR
